@@ -6,7 +6,7 @@ body{margin:0;background:#faf3ee;color:#2b2420;font-family:'DM Sans',Arial,sans-
 a{color:inherit;text-decoration:none}
 button{font:inherit}
 
-:root{--ink:#2b2420;--accent:#b9694a;--accent2:#c98a76;--paper:#faf3ee;--soft:#ecdbd2;--font:'Playfair Display'}
+:root{--ink:#2b2420;--accent:#b8912f;--accent2:#d4b26a;--paper:#faf3ee;--soft:#ecdbd2;--font:'Playfair Display'}
 
 main{background:var(--paper);overflow:hidden}
 
@@ -59,8 +59,9 @@ nav a{opacity:.82}
 .areaGrid article>span{position:absolute;right:26px;bottom:26px;color:var(--accent)}
 
 .about{display:grid;grid-template-columns:.9fr 1.1fr;min-height:760px}
-.aboutVisual{position:relative;background:var(--soft);min-height:600px}
-.visualBlock{position:absolute;inset:0;background:linear-gradient(135deg,var(--accent2) 0%,var(--soft) 60%)}
+.aboutVisual{position:relative;background:var(--soft);min-height:600px;overflow:hidden}
+.aboutVisual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visualBlock{position:absolute;inset:0;background:linear-gradient(0deg,var(--ink) 0%,transparent 55%);opacity:.55}
 .stamp{position:absolute;right:-60px;bottom:60px;width:140px;height:140px;background:var(--ink);color:var(--paper);border-radius:50%;display:grid;place-items:center;font-family:var(--font);font-size:38px;z-index:2}
 .stamp small{display:block;font:8px 'DM Sans';letter-spacing:.16em;margin-top:-32px}
 .aboutCopy{padding:11vw 8vw;display:flex;flex-direction:column;justify-content:center}
